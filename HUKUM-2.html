@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusEarn - Student Hub</title>
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+    }
+    header {
+      background-color: #1f1f1f;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    header h1 {
+      margin: 0;
+      color: #00bcd4;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    header img {
+      width: 32px;
+      height: 32px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      color: #f0f0f0;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00bcd4;
+    }
+    section {
+      padding: 3rem 2rem;
+      text-align: center;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2rem;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    .cta-button {
+      background-color: #00bcd4;
+      color: #121212;
+      padding: 0.8rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 1rem;
+    }
+    .grid {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+    .card {
+      background-color: rgba(31, 31, 31, 0.9);
+      padding: 1.5rem;
+      border-radius: 10px;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+      text-align: left;
+    }
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      background-color: rgba(31, 31, 31, 0.9);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    input {
+      width: 100%;
+      padding: 1rem;
+      margin: 1rem 0;
+      border: none;
+      border-radius: 5px;
+      background-color: #2c2c2c;
+      color: #f0f0f0;
+      font-size: 1.1rem;
+    }
+    input::placeholder {
+      color: #aaa;
+    }
+    button {
+      background-color: #00bcd4;
+      color: #121212;
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 1rem;
+      font-size: 1.1rem;
+    }
+    footer {
+      background-color: #1f1f1f;
+      color: #aaa;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+      border-top: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Logo">CampusEarn</h1>
+    <nav>
+      <ul>
+        <li><a href="#jobs">Jobs</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1557682224-5b8590cd9ec5');">
+    <div class="overlay">
+      <h2>Empowering Students to Earn</h2>
+      <p>Find jobs, offer services, and grow your skills — all in one place.</p>
+      <a href="#login" class="cta-button">Get Started</a>
+    </div>
+  </section>
+  <section id="jobs" style="background-image: url('https://images.unsplash.com/photo-1591696205602-2f950c417cb9');">
+  <div class="overlay">
+    <h2>Student Jobs</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Campus Ambassador</h3>
+        <p>Promote brands on campus. Flexible hours. ₹5000/month.</p>
+      </div>
+      <div class="card">
+        <h3>Online Tutor</h3>
+        <p>Teach school subjects or coding. ₹300/hour.</p>
+      </div>
+      <div class="card">
+        <h3>Content Writer</h3>
+        <p>Write blogs and articles. ₹250/article.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="background-image: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d');">
+  <div class="overlay">
+    <h2>Student Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Resume Review</h3>
+        <p>Get personalized feedback from seniors and recruiters to make your resume stand out.</p>
+      </div>
+      <div class="card">
+        <h3>Design Help</h3>
+        <p>Hire student designers for posters, carousels, and presentations that pop.</p>
+      </div>
+      <div class="card">
+        <h3>Assignment Support</h3>
+        <p>Collaborate with peers for academic help, research guidance, and project reviews.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+   <section id="reviews" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');">
+    <div class="overlay">
+      <h2>Student Reviews</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Saksham Shukla</h3>
+          <p>"CampusEarn gave me my first freelance opportunity. It’s a game-changer for students."</p>
+        </div>
+        <div class="card">
+          <h3>Kaushiki Upadhyay</h3>
+          <p>"I love how easy it is to connect with other students and find meaningful work."</p>
+        </div>
+        <div class="card">
+          <h3>Priyanshi Aggarwal</h3>
+          <p>"The resume review service helped me land my first internship. Highly recommended!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="blogs" style="background-image: url('https://images.unsplash.com/photo-1517430816045-df4b7de11d1d');">
+    <div class="overlay">
+      <h2>Student Blogs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>How to Build a Portfolio</h3>
+          <p>Tips and tools to showcase your skills online and impress recruiters.</p>
+        </div>
+        <div class="card">
+          <h3>Top 5 Freelance Sites</h3>
+          <p>Explore platforms where students can earn by offering their skills.</p>
+        </div>
+        <div class="card">
+          <h3>Mastering LinkedIn</h3>
+          <p>Learn how to optimize your profile and grow your professional network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="login" style="background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c');">
+    <div class="overlay">
+      <h2>Login / Sign Up</h2>
+      <form>
+        <input type="text" placeholder="Username" required />
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+<section id="developers" style="background-image: url('https://images.unsplash.com/photo-1522199710521-72d69614c702'); background-size: cover; background-position: center; padding: 4rem 2rem; text-align: center;">
+  <div style="background-color: rgba(0,0,0,0.6); padding: 2rem; border-radius: 10px;">
+    <h2 style="color: #00bcd4; margin-bottom: 2rem;">Meet the Developers</h2>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem;">
+      
+      <div style="text-align: center;">
+        <img src="C:\Users\mujee\Videos\Captures\WhatsApp Image 2025-11-06 at 23.31.44_d81e989e.jpg" alt="Developer 1" style="width: 140px; height: 140px; border-radius: 50%; border: 3px solid #00bcd4; object-fit: cover;">
+        <h3 style="color: #00bcd4; margin-top: 0.5rem;">Priyanshi Aggarwal</h3>
+        <p style="color: #f0f0f0;">Team Member</p>
+      </div>
+
+      <div style="text-align: center;">
+        <img src="C:\Users\mujee\Videos\Captures\WhatsApp Image 2025-11-06 at 23.32.01_e0b0b7d7.jpg" alt="Developer 2" style="width: 140px; height: 140px; border-radius: 50%; border: 3px solid #00bcd4; object-fit: cover;">
+        <h3 style="color: #00bcd4; margin-top: 0.5rem;">Saksham Shukla</h3>
+        <p style="color: #f0f0f0;">Team Member</p>
+      </div>
+
+      <div style="text-align: center;">
+        <img src="C:\Users\mujee\Videos\Captures\WhatsApp Image 2025-11-06 at 23.32.28_bff1c78f.jpg" alt="Developer 3" style="width: 140px; height: 140px; border-radius: 50%; border: 3px solid #00bcd4; object-fit: cover;">
+        <h3 style="color: #00bcd4; margin-top: 0.5rem;">Mujeeb Ahmad</h3>
+        <p style="color: #f0f0f0;">Team Member</p>
+      </div>
+
+      <div style="text-align: center;">
+        <img src="C:\Users\mujee\Videos\Captures\WhatsApp Image 2025-11-06 at 23.32.37_9da8656e.jpg" alt="Developer 4" style="width: 140px; height: 140px; border-radius: 50%; border: 3px solid #00bcd4; object-fit: cover;">
+        <h3 style="color: #00bcd4; margin-top: 0.5rem;">Kaushiki Upadhyay</h3>
+        <p style="color: #f0f0f0;">Team Member</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>Contact us: 8081838277 | agwpriyanshi@gmail.com</p>
+    <p>&copy; 2025 CampusEarn. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
